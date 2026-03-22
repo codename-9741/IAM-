@@ -1,0 +1,10 @@
+{
+    "venvPath": "",
+    "pythonPath": "C:\\Users\\P RAHUL\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "extraPaths": [
+        "."
+    ],
+    "typeCheckingMode": "basic",
+    "reportMissingImports": "warning",
+    "reportMissingModuleSource": "none"
+}

@@ -1,0 +1,7 @@
+{"alert_id": "abc-123", "verdict": "FP", "analyst_id": "john_doe", "notes": "Benign admin behavior", "timestamp": "2026-03-13T10:04:24.854411Z"}
+{"alert_id": "abc-123", "verdict": "FP", "analyst_id": "john_doe", "notes": "Benign admin behavior", "timestamp": "2026-03-13T10:05:03.973367Z"}
+{"alert_id": "abc-123", "verdict": "FP", "analyst_id": "john_doe", "notes": "Benign admin behavior", "timestamp": "2026-03-13T10:09:45.487062Z"}
+{"alert_id": "abc-123", "verdict": "FP", "analyst_id": "john_doe", "notes": "Benign admin behavior", "timestamp": "2026-03-13T10:18:16.965695Z"}
+{"alert_id": "abc-123", "verdict": "FP", "analyst_id": "john_doe", "notes": "Benign admin behavior", "timestamp": "2026-03-13T10:19:42.288428Z"}
+{"alert_id": "abc-123", "verdict": "FP", "analyst_id": "john_doe", "notes": "Benign admin behavior", "timestamp": "2026-03-13T10:27:03.028497Z"}
+{"alert_id": "test-alert-001", "verdict": "TP", "analyst_id": "rahul", "notes": "Confirmed privilege escalation attempt", "timestamp": "2026-03-13T10:29:26.611996Z"}

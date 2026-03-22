@@ -1,0 +1,257 @@
+{
+  "arn:aws:iam::111122223333:role/ComputeRole": {
+    "mean": {
+      "api_call_count": 49.0,
+      "unique_actions": 3.0,
+      "source_ip_entropy": -1.4426951595367387e-09,
+      "role_assumption_depth": 1.0,
+      "privilege_action_score": 65.0
+    },
+    "std": {
+      "api_call_count": 0.0,
+      "unique_actions": 0.0,
+      "source_ip_entropy": 0.0,
+      "role_assumption_depth": 0.0,
+      "privilege_action_score": 0.0
+    },
+    "event_count": 1
+  },
+  "arn:aws:iam::111122223333:role/Web-Server-Role": {
+    "mean": {
+      "api_call_count": 17.0,
+      "unique_actions": 1.0,
+      "source_ip_entropy": -1.4426951595367387e-09,
+      "role_assumption_depth": 1.0,
+      "privilege_action_score": 34.0
+    },
+    "std": {
+      "api_call_count": 0.0,
+      "unique_actions": 0.0,
+      "source_ip_entropy": 0.0,
+      "role_assumption_depth": 0.0,
+      "privilege_action_score": 0.0
+    },
+    "event_count": 1
+  },
+  "arn:aws:iam::111122223333:user/compromised_dev": {
+    "mean": {
+      "api_call_count": 50.0,
+      "unique_actions": 2.0,
+      "source_ip_entropy": -1.4426951595367387e-09,
+      "role_assumption_depth": 0.0,
+      "privilege_action_score": 150.0
+    },
+    "std": {
+      "api_call_count": 0.0,
+      "unique_actions": 0.0,
+      "source_ip_entropy": 0.0,
+      "role_assumption_depth": 0.0,
+      "privilege_action_score": 0.0
+    },
+    "event_count": 1
+  },
+  "arn:aws:iam::111122223333:user/dev_user_1": {
+    "mean": {
+      "api_call_count": 1.0434782608695652,
+      "unique_actions": 1.0434782608695652,
+      "source_ip_entropy": 0.0434782593641442,
+      "role_assumption_depth": 0.15217391304347827,
+      "privilege_action_score": 0.8260869565217391
+    },
+    "std": {
+      "api_call_count": 0.2061845709423622,
+      "unique_actions": 0.2061845709423622,
+      "source_ip_entropy": 0.20618457064490076,
+      "role_assumption_depth": 0.36315844747302034,
+      "privilege_action_score": 0.949955503661723
+    },
+    "event_count": 46
+  },
+  "arn:aws:iam::111122223333:user/dev_user_10": {
+    "mean": {
+      "api_call_count": 1.0222222222222221,
+      "unique_actions": 1.0222222222222221,
+      "source_ip_entropy": 0.022222220747467172,
+      "role_assumption_depth": 0.044444444444444446,
+      "privilege_action_score": 0.6222222222222222
+    },
+    "std": {
+      "api_call_count": 0.14907119849998599,
+      "unique_actions": 0.14907119849998599,
+      "source_ip_entropy": 0.14907119828492174,
+      "role_assumption_depth": 0.2084090771399927,
+      "privilege_action_score": 0.8059124949366088
+    },
+    "event_count": 45
+  },
+  "arn:aws:iam::111122223333:user/dev_user_2": {
+    "mean": {
+      "api_call_count": 1.0909090909090908,
+      "unique_actions": 1.0681818181818181,
+      "source_ip_entropy": 0.09090908933524165,
+      "role_assumption_depth": 0.13636363636363635,
+      "privilege_action_score": 1.0227272727272727
+    },
+    "std": {
+      "api_call_count": 0.29080336345115265,
+      "unique_actions": 0.2549717059293527,
+      "source_ip_entropy": 0.29080336303161214,
+      "role_assumption_depth": 0.34714175717877416,
+      "privilege_action_score": 1.0227331453907031
+    },
+    "event_count": 44
+  },
+  "arn:aws:iam::111122223333:user/dev_user_3": {
+    "mean": {
+      "api_call_count": 1.0952380952380953,
+      "unique_actions": 1.0714285714285714,
+      "source_ip_entropy": 0.07142856988282664,
+      "role_assumption_depth": 0.11904761904761904,
+      "privilege_action_score": 0.7142857142857143
+    },
+    "std": {
+      "api_call_count": 0.29710175718617465,
+      "unique_actions": 0.26066118021500656,
+      "source_ip_entropy": 0.26066117983895204,
+      "role_assumption_depth": 0.32777006756156785,
+      "privilege_action_score": 0.9182622582426504
+    },
+    "event_count": 42
+  },
+  "arn:aws:iam::111122223333:user/dev_user_4": {
+    "mean": {
+      "api_call_count": 1.1272727272727272,
+      "unique_actions": 1.1090909090909091,
+      "source_ip_entropy": 0.10154477114030465,
+      "role_assumption_depth": 0.10909090909090909,
+      "privilege_action_score": 0.6909090909090909
+    },
+    "std": {
+      "api_call_count": 0.38751561280592306,
+      "unique_actions": 0.3688182967626959,
+      "source_ip_entropy": 0.33180154604887574,
+      "role_assumption_depth": 0.3146266024828463,
+      "privilege_action_score": 0.8360561577967709
+    },
+    "event_count": 55
+  },
+  "arn:aws:iam::111122223333:user/dev_user_5": {
+    "mean": {
+      "api_call_count": 1.0625,
+      "unique_actions": 1.0625,
+      "source_ip_entropy": 0.06249999846713639,
+      "role_assumption_depth": 0.10416666666666667,
+      "privilege_action_score": 0.75
+    },
+    "std": {
+      "api_call_count": 0.24462302739504083,
+      "unique_actions": 0.24462302739504083,
+      "source_ip_entropy": 0.2446230270421244,
+      "role_assumption_depth": 0.3087092781885836,
+      "privilege_action_score": 0.8872621047656614
+    },
+    "event_count": 48
+  },
+  "arn:aws:iam::111122223333:user/dev_user_6": {
+    "mean": {
+      "api_call_count": 1.0784313725490196,
+      "unique_actions": 1.0588235294117647,
+      "source_ip_entropy": 0.07843137099317189,
+      "role_assumption_depth": 0.19607843137254902,
+      "privilege_action_score": 0.7843137254901961
+    },
+    "std": {
+      "api_call_count": 0.2715243823233531,
+      "unique_actions": 0.23763541031440183,
+      "source_ip_entropy": 0.2715243819316263,
+      "role_assumption_depth": 0.40097919363165246,
+      "privilege_action_score": 1.006254947619063
+    },
+    "event_count": 51
+  },
+  "arn:aws:iam::111122223333:user/dev_user_7": {
+    "mean": {
+      "api_call_count": 1.1142857142857143,
+      "unique_actions": 1.1142857142857143,
+      "source_ip_entropy": 0.11428571267813971,
+      "role_assumption_depth": 0.11428571428571428,
+      "privilege_action_score": 0.5428571428571428
+    },
+    "std": {
+      "api_call_count": 0.32280285109067564,
+      "unique_actions": 0.32280285109067564,
+      "source_ip_entropy": 0.32280285062496966,
+      "role_assumption_depth": 0.32280285109067564,
+      "privilege_action_score": 0.8168395746756536
+    },
+    "event_count": 35
+  },
+  "arn:aws:iam::111122223333:user/dev_user_8": {
+    "mean": {
+      "api_call_count": 1.0408163265306123,
+      "unique_actions": 1.0408163265306123,
+      "source_ip_entropy": 0.04081632502903158,
+      "role_assumption_depth": 0.22448979591836735,
+      "privilege_action_score": 0.7755102040816326
+    },
+    "std": {
+      "api_call_count": 0.19991494790174605,
+      "unique_actions": 0.19991494790174605,
+      "source_ip_entropy": 0.19991494761332976,
+      "role_assumption_depth": 0.42156979070537554,
+      "privilege_action_score": 0.918905737876329
+    },
+    "event_count": 49
+  },
+  "arn:aws:iam::111122223333:user/dev_user_9": {
+    "mean": {
+      "api_call_count": 1.08,
+      "unique_actions": 1.06,
+      "source_ip_entropy": 0.07169924845631236,
+      "role_assumption_depth": 0.04,
+      "privilege_action_score": 0.7
+    },
+    "std": {
+      "api_call_count": 0.3404678653660853,
+      "unique_actions": 0.23989793748209526,
+      "source_ip_entropy": 0.2946830532571547,
+      "role_assumption_depth": 0.19794866372215741,
+      "privilege_action_score": 0.9529760045804524
+    },
+    "event_count": 50
+  },
+  "arn:aws:iam::444455556666:role/Admin-Cross-Account": {
+    "mean": {
+      "api_call_count": 17.0,
+      "unique_actions": 1.0,
+      "source_ip_entropy": -1.4426951595367387e-09,
+      "role_assumption_depth": 2.0,
+      "privilege_action_score": 34.0
+    },
+    "std": {
+      "api_call_count": 0.0,
+      "unique_actions": 0.0,
+      "source_ip_entropy": 0.0,
+      "role_assumption_depth": 0.0,
+      "privilege_action_score": 0.0
+    },
+    "event_count": 1
+  },
+  "arn:aws:iam::777788889999:role/Dev-Admin-Role": {
+    "mean": {
+      "api_call_count": 17.0,
+      "unique_actions": 1.0,
+      "source_ip_entropy": -1.4426951595367387e-09,
+      "role_assumption_depth": 3.0,
+      "privilege_action_score": 34.0
+    },
+    "std": {
+      "api_call_count": 0.0,
+      "unique_actions": 0.0,
+      "source_ip_entropy": 0.0,
+      "role_assumption_depth": 0.0,
+      "privilege_action_score": 0.0
+    },
+    "event_count": 1
+  }
+}

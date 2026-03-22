@@ -1,0 +1,178 @@
+openapi: 3.1.0
+info:
+  title: IAM IAM Abuse Detection API
+  description: Detects anomalous IAM behaviors across AWS and Azure via Isolation
+    Forest & LSTM
+  version: 1.0.0
+paths:
+  /ingest/:
+    post:
+      tags:
+      - Ingestion
+      summary: Ingest Events
+      description: Accepts raw IAM events for asynchronous background processing.
+      operationId: ingest_events_ingest__post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/EventPayload'
+        required: true
+      responses:
+        '202':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /detect/:
+    post:
+      tags:
+      - Detection
+      summary: Detect Anomaly
+      description: Scores a single preprocessed feature vector through the ML ensemble.
+      operationId: detect_anomaly_detect__post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/DetectPayload'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /feedback/:
+    post:
+      tags:
+      - Feedback
+      summary: Submit Feedback
+      description: Accepts analyst True Positive (TP) or False Positive (FP) verdicts.
+      operationId: submit_feedback_feedback__post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FeedbackPayload'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /health:
+    get:
+      summary: Health Check
+      operationId: health_check_health_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+components:
+  schemas:
+    DetectPayload:
+      properties:
+        event_features:
+          additionalProperties: true
+          type: object
+          title: Event Features
+        event_sequence:
+          items:
+            items:
+              type: number
+            type: array
+          type: array
+          title: Event Sequence
+      type: object
+      required:
+      - event_features
+      title: DetectPayload
+    EventPayload:
+      properties:
+        events:
+          items:
+            additionalProperties: true
+            type: object
+          type: array
+          title: Events
+        source:
+          type: string
+          title: Source
+          default: custom
+      type: object
+      required:
+      - events
+      title: EventPayload
+    FeedbackPayload:
+      properties:
+        alert_id:
+          type: string
+          title: Alert Id
+        verdict:
+          type: string
+          title: Verdict
+        analyst_id:
+          type: string
+          title: Analyst Id
+        notes:
+          type: string
+          title: Notes
+          default: ''
+      type: object
+      required:
+      - alert_id
+      - verdict
+      - analyst_id
+      title: FeedbackPayload
+    HTTPValidationError:
+      properties:
+        detail:
+          items:
+            $ref: '#/components/schemas/ValidationError'
+          type: array
+          title: Detail
+      type: object
+      title: HTTPValidationError
+    ValidationError:
+      properties:
+        loc:
+          items:
+            anyOf:
+            - type: string
+            - type: integer
+          type: array
+          title: Location
+        msg:
+          type: string
+          title: Message
+        type:
+          type: string
+          title: Error Type
+      type: object
+      required:
+      - loc
+      - msg
+      - type
+      title: ValidationError

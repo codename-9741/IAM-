@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VSCode / IDEs
+.vscode/
+.idea/
+*.swp
+
+# ML / Models
+# It is generally bad practice to push large .pkl models to Git without Git LFS. 
+# Depending on the size, we might want to ignore models/ unless they are small.
+# The user's models folder has 'isolation_forest.pkl' which is 548KB, so it's small enough.
+# We will not ignore the models directory.

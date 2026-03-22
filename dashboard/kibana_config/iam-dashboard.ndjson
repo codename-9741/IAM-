@@ -1,0 +1,9 @@
+{
+  "attributes": {
+    "title": "IAM Detection - Kibana Alerts Dashboard",
+    "description": "Dashboard for monitoring IAM anomalous activities",
+    "panelsJSON": "[{\"gridData\":{\"x\":0,\"y\":0,\"w\":24,\"h\":15,\"i\":\"1\"},\"panelRefName\":\"panel_0\"}]"
+  },
+  "id": "iam-alerts-dashboard",
+  "type": "dashboard"
+}

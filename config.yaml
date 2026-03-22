@@ -1,0 +1,8 @@
+anomaly_threshold: 0.65
+retrain_fp_rate_trigger: 0.20
+cloudtrail_region: us-east-1
+siem_backend: elasticsearch
+mitre_technique_map:
+  role_chain: T1078
+  priv_esc: T1548
+  lateral: T1550

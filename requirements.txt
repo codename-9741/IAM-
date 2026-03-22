@@ -1,0 +1,17 @@
+boto3
+azure-identity
+azure-monitor-query
+pandas
+numpy
+scikit-learn
+tensorflow
+mlflow
+fastapi
+uvicorn
+elasticsearch
+pytest
+pytest-cov
+apache-airflow
+pyyaml
+python-dotenv
+openapi-spec-validator
